@@ -1,0 +1,16 @@
+# Large or private files: do not commit
+*.pth
+*.mov
+*.mp4
+*.avi
+*.vtk
+*.nii.gz
+*.npy
+outputs/
+echo_lv_dataset/
+echo_lv_dataset.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

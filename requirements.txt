@@ -1,0 +1,9 @@
+numpy
+opencv-python
+scipy
+scikit-image
+pandas
+matplotlib
+torch
+segment-anything
+pyvista
