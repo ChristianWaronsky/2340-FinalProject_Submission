@@ -43,7 +43,7 @@ Place these in the project folder (on Colab: `MyDrive/2340-FinalProject/2340_Fin
 
 1. Open the notebook in Google Colab and select a GPU runtime.
 2. Run Part A and Part B top to bottom. Part A asks for the starting wall heights (press Enter for the defaults used in the presentation).
-3. Load `outputs/lv_isolated_MedSAM_cleaned.vtk` in 3D Slicer, draw the crop region, and save it as `outputs/cropmesh.vtk`.
+3. Load `outputs/lv_isolated_MedSAM_cleaned.vtk` in 3D Slicer, draw the crop region, and save it as `outputs/cropmesh.vtk`. To skip the 3D slicer step (recommended for grading purposes), simply download cropmesh.vtk (https://drive.google.com/file/d/1uSAmOu5wd-QQT4WmvGrkXphlhD4rmhIy/view?usp=sharing) 
 4. Run the last cell, then open `outputs/masked_LV.vtk` in ParaView.
 
 ## Next steps
