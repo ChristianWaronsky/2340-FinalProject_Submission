@@ -35,9 +35,9 @@ requirements.txt               packages for running locally
 
 Place these in the project folder (on Colab: `MyDrive/2340-FinalProject/2340_FinalProject_MedSAM/`):
 
-- `sample_ECG.mov`: the echocardiogram video
+- `sample_ECG.mov`: the echocardiogram video (https://drive.google.com/file/d/1uoo88V4zIAhvpddjuUbfxjWHDVtNSSy_/view?usp=sharing) 
 - `medsam_vit_b.pth`: MedSAM checkpoint, from the [MedSAM repository](https://github.com/bowang-lab/MedSAM)
-- `echo_lv_dataset/`: expert-annotated frames (`images/` and `masks/`, same filenames)
+- `echo_lv_dataset/`: expert-annotated frames (`images/` and `masks/`, same filenames); (https://drive.google.com/drive/folders/15-akPB7nbBsHD1KALu6A6w0D0zIaUNnX?usp=sharing) 
 
 ## How to run
 
